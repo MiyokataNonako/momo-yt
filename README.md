@@ -3,13 +3,13 @@
 An add-on for the MOMO app on Android. It plays a web video link that you share to it, on the phone and, through
 MOMO, on the dashboard of an OMOWAY scooter. It only works together with MOMO.
 
-![A video beside MOMO's map on the dashboard](docs/momo-yt-dash-split.png)
+![Live Map View: a video beside MOMO's map on the dashboard](docs/momo-yt-dash-split.png)
 
-*Split view: the video beside MOMO's map, with the scooter's own figures around it.*
+*Live Map View*
 
-![A video filling the dashboard](docs/momo-yt-dash-full.png)
+![Full Screen View: a video filling the dashboard](docs/momo-yt-dash-full.png)
 
-*Full screen.*
+*Full Screen View*
 
 This repository is the complete source of the add-on as released, offered under the GNU General Public License,
 version 3 or (at your option) any later version. See `LICENSE`.
