@@ -17,19 +17,6 @@ version 3 or (at your option) any later version. See `LICENSE`.
 MOMO itself is a separate app and is not part of this repository or of this licence; the add-on talks to it
 through the interface in `plugin-api/`.
 
-## Building
-
-You need JDK 17 and the Android SDK (platform 36).
-
-    ./gradlew :plugin-youtube:assembleDebug
-
-A debug build installs as `com.garapendewe.momo.plugin.youtube.dev` and talks to a development copy of MOMO.
-For a release build, put a `keystore.properties` beside this file with `storeFile`, `storePassword`, `keyAlias`
-and `keyPassword`, then run `./gradlew :plugin-youtube:assembleRelease`.
-
-A build you make yourself will not work with the MOMO from Google Play. You are still free to study, change and
-share this source under the licence.
-
 ## No warranty
 
 This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied
