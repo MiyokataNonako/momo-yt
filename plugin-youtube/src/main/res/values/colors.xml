@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Cockpit palette: a dark instrument housing with a warm signal-amber signature. -->
+    <color name="graphite">#0D1519</color>        <!-- base / background -->
+    <color name="slate">#15222A</color>           <!-- raised panels -->
+    <color name="slate_high">#1B2B34</color>       <!-- highest surface -->
+    <color name="hairline">#26353E</color>         <!-- borders, dividers -->
+    <color name="text_primary">#EAF1F4</color>
+    <color name="text_muted">#7E939E</color>
+    <color name="amber">#FFB23E</color>            <!-- the one bold accent -->
+    <color name="amber_container">#2E2614</color>
+    <color name="amber_ripple">#40FFB23E</color>
+    <color name="signal_green">#36D399</color>     <!-- live state only -->
+    <color name="signal_red">#FF6B6B</color>       <!-- alert state only -->
+    <color name="iptv_tile">#1B2B34</color>        <!-- dark cockpit tile behind channel logos (logos get a white outline) -->
+    <color name="seg_stroke">#4A5A64</color>       <!-- visible divider between segmented toggle options -->
+    <color name="stop_red">#D32F2F</color>         <!-- deep red for a filled Stop button; holds white text at ~5:1 -->
+
+    <!-- Legacy names kept so every existing screen re-skins to the cockpit palette unchanged. -->
+    <color name="brand">#FFB23E</color>
+    <color name="brand_container">#2E2614</color>
+    <color name="on_brand_container">#FFD79A</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="icon">#7E939E</color>
+    <color name="state_green">#36D399</color>
+    <color name="state_red">#FF6B6B</color>
+    <color name="state_amber">#FFB23E</color>
+
+    <!-- App icon: white MO² wordmark on a pure-black tile (per the brand sheet). -->
+    <color name="ic_launcher_background">#000000</color>
+</resources>

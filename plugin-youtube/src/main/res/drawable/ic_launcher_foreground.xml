@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  An add-on's launcher icon: MOMO's "mo2" mark, smaller, centred in the lower half, and the icon's top right corner cut
+  out as a puzzle piece (white outline, black inside) that carries the add-on's own glyph in white. The piece runs
+  past the top and right of what a launcher shows (the middle 72 of 108), so whatever shape the launcher cuts the
+  icon to, the piece starts at its edge. The glyph stays inside the circle every launcher keeps; the mark is centred below the piece; a launcher that cuts
+  icons to a circle may shave the foot of the m.
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- MOMO's mark (the paths of the main app's icon), at 0.7 -->
+    <group android:scaleX="0.7" android:scaleY="0.7" android:translateX="16.75" android:translateY="36.2">
+        <path
+            android:fillColor="#00000000" android:strokeColor="#FFFFFFFF" android:strokeWidth="7"
+            android:strokeLineCap="round" android:strokeLineJoin="round"
+            android:pathData="M23,64 L23,50 A5,5 0 0,1 33,50 L33,64 M33,50 A5,5 0 0,1 43,50 L43,64" />
+        <path
+            android:fillColor="#00000000" android:strokeColor="#FFFFFFFF" android:strokeWidth="7"
+            android:strokeLineCap="round" android:strokeLineJoin="round"
+            android:pathData="M63,45 A9.5,9.5 0 1,1 63,64 A9.5,9.5 0 1,1 63,45 Z" />
+        <path
+            android:fillColor="#00000000" android:strokeColor="#FFFFFFFF" android:strokeWidth="4"
+            android:strokeLineCap="round" android:strokeLineJoin="round"
+            android:pathData="M78,41 Q78,37.5 81.5,37.5 Q85,37.5 85,41 Q85,44 82,46 L78,49.5 L85,49.5" />
+    </group>
+
+    <!-- The puzzle piece: its left side (a knob, outwards) and its lower side (a socket, inwards) are what is seen -->
+    <path
+        android:fillColor="#FF000000" android:strokeColor="#FFFFFFFF" android:strokeWidth="3"
+        android:strokeLineJoin="round"
+        android:pathData="M52,8 V30.5 A5,5 0 1,0 52,40.5 V53 H66.5 A5,5 0 1,1 76.5,53 H100 V8 Z" />
+
+    <!-- The add-on's glyph: the rounded play button, its outline from the drawing on Wikimedia Commons
+         ("YouTube full-color icon (2017).svg", 28.57 x 20), in white with the triangle left black -->
+    <group android:scaleX="0.63" android:scaleY="0.63" android:translateX="62.5" android:translateY="28.7">
+        <path android:fillColor="#FFFFFFFF" android:pathData="M27.9727 3.12324C27.6435 1.89323 26.6768 0.926623 25.4468 0.597366C23.2197 0 14.285 0 14.285 0C14.285 0 5.35042 0 3.12323 0.597366C1.89323 0.926623 0.926623 1.89323 0.597366 3.12324C0 5.35042 0 10 0 10C0 10 0 14.6496 0.597366 16.8768C0.926623 18.1068 1.89323 19.0734 3.12323 19.4026C5.35042 20 14.285 20 14.285 20C14.285 20 23.2197 20 25.4468 19.4026C26.6768 19.0734 27.6435 18.1068 27.9727 16.8768C28.5701 14.6496 28.5701 10 28.5701 10C28.5701 10 28.5677 5.35042 27.9727 3.12324Z" />
+        <path android:fillColor="#FF000000" android:pathData="M11.4253 14.2854L18.8477 10.0004L11.4253 5.71533V14.2854Z" />
+    </group>
+</vector>

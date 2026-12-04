@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MOMO-YT</string>
+    <string name="yt_page">YouTube</string>
+    <string name="yt_hint">Paste a video or playlist link, or share one to MOMO.</string>
+    <string name="yt_link">Video or playlist link</string>
+    <string name="yt_paste">Paste a link and load it</string>
+    <string name="yt_nothing">Nothing loaded yet</string>
+    <string name="yt_reading">Reading the link…</string>
+    <string name="yt_not_a_video">That link is not a video or a playlist.</string>
+    <string name="yt_empty_list">That playlist has no videos this add-on can read.</string>
+    <string name="yt_failed">Could not play this: %1$s</string>
+    <string name="yt_need_momo">This add-on works only with MOMO. Open MOMO and share the link to it.</string>
+    <string name="yt_no_dash">Playing on the phone only. Connect MOMO to the scooter to show it on the dash.</string>
+    <string name="yt_old_momo">Update MOMO to use this add-on.</string>
+    <string name="yt_refused">MOMO did not accept this add-on.</string>
+    <string name="yt_revoked">The scooter dash was taken over by another mode.</string>
+    <string name="yt_stop">Stop</string>
+    <string name="yt_previous">Previous video</string>
+    <string name="yt_play_pause">Play or pause</string>
+    <string name="yt_next">Next video</string>
+    <string name="yt_subtitles">Subtitles</string>
+    <string name="yt_subtitles_off">Off</string>
+    <string name="yt_subtitles_none">This video has no subtitles</string>
+    <string name="yt_subtitles_value">Subtitles: %1$s</string>
+    <string name="yt_autonext">Play a related video when one ends</string>
+    <string name="yt_quality">Source Quality</string>
+    <string name="yt_q_360">360p</string>
+    <string name="yt_q_480">480p</string>
+    <string name="yt_q_720">720p</string>
+    <string name="yt_quality_note">The dash shows 360 lines either way. 720p looks clean and uses about 1 GB an hour; 360p uses a third of that and looks blocky.</string>
+    <string name="yt_tab_now">Now playing</string>
+    <string name="yt_tab_list">Playlist</string>
+    <string name="yt_tab_list_count">Playlist (%1$d)</string>
+    <string name="yt_list_empty">A single video is playing. Open a playlist link and its videos are listed here.</string>
+    <string name="yt_map">Full screen</string>
+    <string name="yt_cover">Cover of the video</string>
+    <string name="yt_count">%1$d of %2$d</string>
+    <string name="yt_notif_channel">YouTube</string>
+    <string name="yt_notif_title">MOMO-YT</string>
+    <string name="yt_notif_text">Playing a video on the dash.</string>
+    <string name="yt_notif_stop">Stop</string>
+    <style name="ShapeAppearance.Yt.Cover" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">14dp</item>
+    </style>
+</resources>

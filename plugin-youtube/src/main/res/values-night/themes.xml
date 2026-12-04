@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Dark mode uses the same cockpit palette as day (graphite + amber) — no separate accent. -->
+    <style name="Theme.ScooterProjector" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/amber</item>
+        <item name="colorOnPrimary">@color/graphite</item>
+        <item name="colorPrimaryContainer">@color/amber_container</item>
+        <item name="colorOnPrimaryContainer">@color/amber</item>
+        <item name="colorSecondary">@color/signal_green</item>
+        <item name="colorOnSecondary">@color/graphite</item>
+        <item name="android:colorBackground">@color/graphite</item>
+        <item name="colorSurface">@color/graphite</item>
+        <item name="colorSurfaceVariant">@color/slate_high</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+        <item name="colorOnSurfaceVariant">@color/text_muted</item>
+        <item name="colorOutline">@color/hairline</item>
+        <item name="colorOutlineVariant">@color/hairline</item>
+        <item name="colorError">@color/signal_red</item>
+        <item name="android:statusBarColor">@color/graphite</item>
+        <item name="android:navigationBarColor">@color/graphite</item>
+    </style>
+</resources>

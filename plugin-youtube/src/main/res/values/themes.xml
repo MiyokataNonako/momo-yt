@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.ScooterProjector" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/amber</item>
+        <item name="colorOnPrimary">@color/graphite</item>
+        <item name="colorPrimaryContainer">@color/amber_container</item>
+        <item name="colorOnPrimaryContainer">@color/amber</item>
+        <item name="colorSecondary">@color/signal_green</item>
+        <item name="colorOnSecondary">@color/graphite</item>
+        <item name="android:colorBackground">@color/graphite</item>
+        <item name="colorSurface">@color/graphite</item>
+        <item name="colorSurfaceVariant">@color/slate_high</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+        <item name="colorOnSurfaceVariant">@color/text_muted</item>
+        <item name="colorOutline">@color/hairline</item>
+        <item name="colorOutlineVariant">@color/hairline</item>
+        <item name="colorError">@color/signal_red</item>
+        <item name="android:statusBarColor">@color/graphite</item>
+        <item name="android:navigationBarColor">@color/graphite</item>
+        <!-- Stock Material type (the pre-redesign default); only the cockpit colour scheme is kept. -->
+    </style>
+
+    <style name="Text.Omo.TitleLarge" parent="TextAppearance.Material3.TitleLarge">
+        <item name="fontFamily">@font/rajdhani_semibold</item>
+        <item name="android:fontFamily">@font/rajdhani_semibold</item>
+        <item name="android:letterSpacing">0.01</item>
+    </style>
+    <style name="Text.Omo.TitleMedium" parent="TextAppearance.Material3.TitleMedium">
+        <item name="fontFamily">@font/rajdhani_semibold</item>
+        <item name="android:fontFamily">@font/rajdhani_semibold</item>
+    </style>
+    <style name="Text.Omo.LabelLarge" parent="TextAppearance.Material3.LabelLarge">
+        <item name="fontFamily">@font/rajdhani_semibold</item>
+        <item name="android:fontFamily">@font/rajdhani_semibold</item>
+        <item name="android:letterSpacing">0.05</item>
+    </style>
+    <style name="Text.Omo.HeadlineSmall" parent="TextAppearance.Material3.HeadlineSmall">
+        <item name="fontFamily">@font/rajdhani_bold</item>
+        <item name="android:fontFamily">@font/rajdhani_bold</item>
+    </style>
+
+    <!-- Main-hub display styles. -->
+    <style name="Text.Omo.Wordmark" parent="TextAppearance.Material3.HeadlineMedium">
+        <item name="android:fontFamily">@font/rajdhani_bold</item>
+        <item name="android:letterSpacing">0.2</item>
+        <item name="android:textColor">@color/text_primary</item>
+    </style>
+    <style name="Text.Omo.Label" parent="TextAppearance.Material3.LabelMedium">
+        <item name="android:fontFamily">@font/rajdhani_semibold</item>
+        <item name="android:letterSpacing">0.12</item>
+        <item name="android:textColor">@color/text_muted</item>
+    </style>
+    <style name="Text.Omo.State" parent="TextAppearance.Material3.HeadlineSmall">
+        <item name="android:fontFamily">@font/rajdhani_semibold</item>
+    </style>
+    <style name="Text.Omo.Tile" parent="TextAppearance.Material3.TitleMedium">
+        <item name="android:fontFamily">@font/rajdhani_semibold</item>
+        <item name="android:textColor">@color/text_primary</item>
+    </style>
+
+    <!-- Flat panels: hairline border, no elevation. The hero is larger; tiles stay quiet. -->
+    <style name="Widget.Omo.Hero" parent="Widget.Material3.CardView.Filled">
+        <item name="cardBackgroundColor">@color/slate</item>
+        <item name="strokeColor">@color/hairline</item>
+        <item name="strokeWidth">1dp</item>
+        <item name="cardElevation">0dp</item>
+        <item name="cardCornerRadius">20dp</item>
+    </style>
+    <style name="Widget.Omo.Tile" parent="Widget.Material3.CardView.Filled">
+        <item name="cardBackgroundColor">@color/slate</item>
+        <item name="strokeColor">@color/hairline</item>
+        <item name="strokeWidth">1dp</item>
+        <item name="cardElevation">0dp</item>
+        <item name="cardCornerRadius">16dp</item>
+        <item name="rippleColor">@color/amber_ripple</item>
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">true</item>
+    </style>
+
+    <!-- Segmented toggle button (bitrate / fps): a clearly visible divider so the options read as segments. -->
+    <style name="Widget.Omo.SegButton" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="strokeColor">@color/seg_stroke</item>
+        <item name="strokeWidth">1dp</item>
+    </style>
+
+    <!-- The connect action: full-width amber, dark label. -->
+    <style name="Widget.Omo.Connect" parent="Widget.Material3.Button">
+        <item name="android:textColor">@color/graphite</item>
+        <item name="iconTint">@color/graphite</item>
+        <item name="backgroundTint">@color/amber</item>
+        <item name="cornerRadius">14dp</item>
+        <item name="android:letterSpacing">0.06</item>
+    </style>
+
+    <!-- Content bay: a flat slate panel with a hairline border and no elevation (an instrument housing,
+         not a floating card). Non-interactive; use Widget.Omo.Tile when the whole card is tappable. -->
+    <style name="Widget.Omo.Panel" parent="Widget.Material3.CardView.Filled">
+        <item name="cardBackgroundColor">@color/slate</item>
+        <item name="strokeColor">@color/hairline</item>
+        <item name="strokeWidth">1dp</item>
+        <item name="cardElevation">0dp</item>
+        <item name="cardCornerRadius">16dp</item>
+    </style>
+
+    <!-- A bay's header: Rajdhani, sentence case (not tracked all-caps), reads like a panel label. -->
+    <style name="Text.Omo.Section" parent="TextAppearance.Material3.TitleMedium">
+        <item name="android:fontFamily">@font/rajdhani_semibold</item>
+        <item name="fontFamily">@font/rajdhani_semibold</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:letterSpacing">0.02</item>
+    </style>
+
+    <!-- The Stop action on IPTV: a confident filled red with a white label + stop glyph. -->
+    <style name="Widget.Omo.Stop" parent="Widget.Material3.Button">
+        <item name="android:textColor">@color/white</item>
+        <item name="iconTint">@color/white</item>
+        <item name="backgroundTint">@color/stop_red</item>
+        <item name="cornerRadius">14dp</item>
+        <item name="android:letterSpacing">0.04</item>
+    </style>
+
+    <!-- Unified button shape: 14dp radius matching the amber Start-mirror (Connect) button. Each button keeps
+         its own colour (tonal / outlined / filled); only the size + shape are shared. -->
+    <style name="Widget.Omo.Tonal" parent="Widget.Material3.Button.TonalButton">
+        <item name="cornerRadius">14dp</item>
+    </style>
+    <style name="Widget.Omo.Outlined" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="cornerRadius">14dp</item>
+    </style>
+    <style name="Widget.Omo.Filled" parent="Widget.Material3.Button">
+        <item name="cornerRadius">14dp</item>
+    </style>
+</resources>
