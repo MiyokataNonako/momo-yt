@@ -17,10 +17,6 @@ version 3 or (at your option) any later version. See `LICENSE`.
 MOMO itself is a separate app and is not part of this repository or of this licence; the add-on talks to it
 through the interface in `plugin-api/`.
 
-The add-on uses [NewPipeExtractor](https://github.com/TeamNewPipe/NewPipeExtractor) (GPL-3.0-or-later) and
-AndroidX Media3 (Apache-2.0). Two versions of the extractor are linked; the older one is relocated to another
-package at build time (see `plugin-youtube/build.gradle.kts`).
-
 ## Building
 
 You need JDK 17 and the Android SDK (platform 36).
